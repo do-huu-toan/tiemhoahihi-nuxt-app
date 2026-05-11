@@ -6,15 +6,21 @@ import {
   Button,
   Card,
   Descriptions,
+  Divider,
   Drawer,
   Empty,
   Form,
   Input,
+  InputNumber,
   Pagination,
+  Popconfirm,
   Radio,
   Segmented,
+  Select,
   Space,
   Statistic,
+  Switch,
+  Table,
   Tabs,
   Tag
 } from 'ant-design-vue'
@@ -28,15 +34,21 @@ export default defineNuxtPlugin((nuxtApp) => {
     .use(Button)
     .use(Card)
     .use(Descriptions)
+    .use(Divider)
     .use(Drawer)
     .use(Empty)
     .use(Form)
     .use(Input)
+    .use(InputNumber)
     .use(Pagination)
+    .use(Popconfirm)
     .use(Radio)
     .use(Segmented)
+    .use(Select)
     .use(Space)
     .use(Statistic)
+    .use(Switch)
+    .use(Table)
     .use(Tabs)
     .use(Tag)
 })
