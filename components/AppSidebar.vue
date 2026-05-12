@@ -1,25 +1,6 @@
 <script setup lang="ts">
-import {
-  BadgePercent,
-  Boxes,
-  Gift,
-  Heart,
-  Home,
-  PackageCheck,
-  ShoppingBag,
-  Store,
-} from 'lucide-vue-next'
-
-const navItems = [
-  { label: 'Trang chủ', to: '/', icon: Home },
-  { label: 'Sản phẩm', to: '/products/tulip-hong-baby', icon: ShoppingBag },
-  { label: 'Bó hoa', to: '/', icon: Boxes },
-  { label: 'Giỏ hoa', to: '/', icon: Store },
-  { label: 'Ưu đãi', to: '/', icon: BadgePercent },
-  { label: 'Đơn hàng', to: '/orders', icon: PackageCheck },
-  { label: 'Yêu thích', to: '/favorites', icon: Heart },
-  { label: 'Quà tặng', to: '/', icon: Gift }
-]
+import { isNavItemActive, navItems } from '~/data/navigation'
+const route = useRoute()
 </script>
 
 <template>
@@ -31,9 +12,11 @@ const navItems = [
     </NuxtLink>
 
     <nav class="side-nav" aria-label="Điều hướng chính">
-      <NuxtLink v-for="item in navItems" :key="item.label" :to="item.to" class="side-link">
-        <component :is="item.icon" :size="18" />
-        <span>{{ item.label }}</span>
+      <NuxtLink v-for="item in navItems" :key="item.label" :to="item.to" custom v-slot="{ href, navigate }">
+        <a :href="href" class="side-link" :class="{ 'is-active': isNavItemActive(route, item) }" @click="navigate">
+          <component :is="item.icon" :size="18" />
+          <span>{{ item.label }}</span>
+        </a>
       </NuxtLink>
     </nav>
 

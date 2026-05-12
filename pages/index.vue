@@ -48,7 +48,7 @@ const changePage = (page: number) => {
         <span>Tiệm Hoa HiHi <Flower2 :size="20" /></span>
         <h1>Trao hoa xinh<br />Gửi yêu thương</h1>
         <p>Mỗi bó hoa là một lời nhắn nhỏ xinh dành tặng người thương.</p>
-        <NuxtLink to="/products/tulip-hong-baby" class="primary-button ant-primary-link">
+        <NuxtLink to="/products" class="primary-button ant-primary-link">
           Mua hoa ngay
           <ArrowRight :size="19" />
         </NuxtLink>
@@ -94,10 +94,12 @@ const changePage = (page: number) => {
     <section class="section-block">
       <div class="section-heading">
         <h2>Sản phẩm bán chạy <span>hoa</span></h2>
-        <a-button type="link" class="link-button" @click="setCategory('Tất cả')">
-          Xem tất cả
-          <ChevronRight :size="18" />
-        </a-button>
+        <NuxtLink to="/products">
+          <a-button type="link" class="link-button">
+            Xem tất cả
+            <ChevronRight :size="18" />
+          </a-button>
+        </NuxtLink>
       </div>
 
       <div class="filter-row" aria-label="Lọc sản phẩm">

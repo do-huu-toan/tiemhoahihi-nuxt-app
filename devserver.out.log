@@ -1,0 +1,62 @@
+
+> dev
+> nuxt dev --host 127.0.0.1 --port 3000
+
+[90m[32mNuxt [1m3.12.4[22m[90m with Nitro [1m2.9.7[22m[39m
+[get-port] Unable to find an available port (tried 3000 on host "127.0.0.1"). Using alternative port 3002.
+
+[32m  ➜ Local:   [39m [36m[4mhttp://127.0.0.1:[1m3002[22m/[24m[39m
+[90m  ➜ Network:  use [37m--host[90m to expose[39m
+
+[32m√[39m Vite client built in 40ms
+[32m√[39m Vite server built in 1018ms
+[90m[[90mnitro[90m][39m [32m√[39m Nuxt Nitro server built in 817 ms
+[36mi[39m Vite client warmed up in 1ms
+[36mi[39m Vite server warmed up in 8382ms
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile-mobile/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.104.1_0/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_1/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile-mobile/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.104.1_0/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/Temp/scoped_dir10844_1740620909/CRX_INSTALL/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/Temp/scoped_dir10844_1740620909/CRX_INSTALL/offscreendocument.html[22m (x2)
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.104.1_0/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_1/html/craw_window.html[22m
+[36mi[39m [32mhmr update [39m[2m/assets/css/main.css[22m
+[36mi[39m .nuxt/dist directory has been removed. Restarting Nuxt...
+[32m√[39m Vite client built in 131ms
+[32m√[39m Vite server built in 2144ms
+[90m[[90mnitro[90m][39m [32m√[39m Nuxt Nitro server built in 13149 ms
+[36mi[39m Vite client warmed up in 1ms
+[36mi[39m Vite server warmed up in 38516ms
+[36mi[39m [32mhmr update [39m[2m/assets/css/main.css[22m (x2)
+[36mi[39m [32mhmr update [39m[2m/assets/css/main.css[22m (x3)
+[36mi[39m [32mhmr update [39m[2m/assets/css/main.css[22m (x4)
+[36mi[39m .nuxt/dist directory has been removed. Restarting Nuxt...
+[32m√[39m Vite client built in 71ms
+[32m√[39m Vite server built in 1600ms
+[90m[[90mnitro[90m][39m [32m√[39m Nuxt Nitro server built in 8167 ms
+[36mi[39m Vite client warmed up in 0ms
+[36mi[39m Vite server warmed up in 31458ms
+[36mi[39m [32mhmr update [39m[2m/assets/css/main.css[22m (x5)
+[36mi[39m .nuxt/dist directory has been removed. Restarting Nuxt...
+[32m√[39m Vite client built in 53ms
+[32m√[39m Vite server built in 1314ms
+[90m[[90mnitro[90m][39m [32m√[39m Nuxt Nitro server built in 9594 ms
+[36mi[39m Vite client warmed up in 1ms
+[36mi[39m Vite server warmed up in 21979ms
+[36mi[39m .nuxt/dist directory has been removed. Restarting Nuxt...
+[32m√[39m Vite client built in 78ms
+[32m√[39m Vite server built in 2009ms
+[90m[[90mnitro[90m][39m [32m√[39m Nuxt Nitro server built in 10796 ms
+[36mi[39m Vite client warmed up in 1ms
+[36mi[39m Vite server warmed up in 26032ms
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.104.1_0/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_1/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.104.1_0/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile2/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_1/html/craw_window.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile-mobile/Default/Extensions/ghbmnnjooekpmoecnnnilnnbdlolhkhi/1.104.1_0/offscreendocument.html[22m
+[36mi[39m [32mpage reload [39m[2m.chrome-test-profile-mobile/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/html/craw_window.html[22m

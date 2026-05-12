@@ -29,7 +29,12 @@ const submitOrder = () => {
 </script>
 
 <template>
-  <a-drawer v-model:open="cartOpen" width="460" placement="right" class="cart-drawer-ant" :body-style="{ padding: '24px' }">
+  <a-drawer
+    v-model:open="cartOpen"
+    width="min(460px, 100vw)"
+    placement="right"
+    class="cart-drawer-ant"
+  >
     <template #title>
       <span class="drawer-title"><ShoppingCartOutlined /> Giỏ hàng của bạn</span>
     </template>
@@ -41,7 +46,7 @@ const submitOrder = () => {
           <div>
             <strong>{{ item.product.name }}</strong>
             <span>{{ formatPrice(item.product.price) }}</span>
-            <a-space class="mini-quantity">
+            <a-space class="mini-quantity" wrap>
               <a-button size="small" shape="circle" aria-label="Giảm số lượng" @click="updateQuantity(item.slug, item.quantity - 1)">
                 <MinusOutlined />
               </a-button>

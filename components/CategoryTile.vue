@@ -1,8 +1,16 @@
 <script setup lang="ts">
-defineProps<{
-  title: string
-  icon: object
-}>()
+import type { Component, PropType } from 'vue'
+
+defineProps({
+  title: {
+    type: String,
+    required: true
+  },
+  icon: {
+    type: [Object, Function] as PropType<Component>,
+    required: true
+  }
+})
 </script>
 
 <template>
